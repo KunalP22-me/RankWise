@@ -7,6 +7,8 @@
 
 > **Core Principle:** *"The LLM reads and verifies evidence; deterministic code scores."*
 
+
+
 ---
 
 ## 1. System Architecture
@@ -56,6 +58,7 @@ flowchart TD
     end
 ```
 
+
 ---
 
 ## 2. Core Differences: Legacy ATS vs. RankWise
@@ -71,6 +74,8 @@ flowchart TD
 | **Auditability** | Limited | None | Immutable SQLite / Postgres Audit Log |
 
 ---
+
+
 
 ## 3. Key Design Decisions
 
